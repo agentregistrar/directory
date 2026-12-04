@@ -25,7 +25,7 @@ export async function GET() {
     "",
     "## About",
     `- [What this is](${site}/about)`,
-    "- [Agent Identity Protocol](https://docs.agentregistrar.dev/protocol/specification/)",
+    "- [Agent Identity Protocol](https://agentidentityprotocol.dev/spec/v2.3/)",
     "",
   ];
 
